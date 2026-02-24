@@ -1,209 +1,327 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <script src="https://kit.fontawesome.com/3703ccc4da.js" crossorigin="anonymous"></script>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>David Portfolio</title>
+   <meta charset="UTF-8">
+   <script src="https://kit.fontawesome.com/3703ccc4da.js" crossorigin="anonymous"></script>
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>David Portfolio</title>
 
 </head>
 <link rel="stylesheet" href="./style/style.css">
+
 <body>
-    <!-- header part -->
-     <header>
-        <div>
-            <img src="images/logo.png" alt="amike Portfolio">
-        </div>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#portfolio">Portfolio</a></li>
-                <li><a href="#blog">Blog</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-     </header>
-    
+   <!-- header part -->
+   <header class="horizontal">
+      <div>
+         <img id="brandimg" src="images/logo.png" alt="amike Portfolio">
+      </div>
+      <nav>
+         <ul class="horizontal">
+            <li class="nav-item"><a href="#home">Home</a></li>
+            <li class="nav-item"><a href="#services">Services</a></li>
+            <li class="nav-item"><a href="#about">About</a></li>
+            <li class="nav-item"><a href="#skills">Skills</a></li>
+            <li class="nav-item"><a href="#portfolio">Portfolio</a></li>
+            <li class="nav-item"><a href="#blog">Blog</a></li>
+            <li class="nav-item"><a href="#contact">Contact</a></li>
+         </ul>
+      </nav>
 
-     <!-- main part -->
-<main>
-    <!-- Home section -->
-<section id="Home">
-    <!-- left side -->
-    <div>
-        <!-- social icons  -->
-         <div>
-            <div class="social">
-                <i class="fa-brands fa-facebook-f"></i>
+      <div id="mobile-menu">
+         <i class="fa-solid fa-bars"></i>
+      </div>
+   </header>
+
+
+   <!-- main part -->
+   <main>
+      <!-- Home section -->
+      <section id="Home" class="horizontal">
+         <!-- left side -->
+         <div id="left">
+            <!-- social icons  -->
+            <div class="horizontal social-container">
+               <div class="social">
+                  <i class="fa-brands fa-facebook-f"></i>
+               </div>
+               <div class="social">
+                  <i class="fa-brands fa-twitter"></i>
+               </div>
+               <div class="social">
+                  <i class="fa-brands fa-pinterest"></i>
+               </div>
+               <div class="social">
+                  <i class="fa-brands fa-instagram"></i>
+               </div>
+               <div class="social">
+                  <i class="fa-brands fa-behance"></i>
+               </div>
             </div>
-            <div class="social">
-                <i class="fa-brands fa-twitter"></i>
-            </div>
-            <div class="social">
-                <i class="fa-brands fa-pinterest"></i>
-            </div>
-            <div class="social">
-                <i class="fa-brands fa-instagram"></i>
-            </div>
-            <div class="social">
-                <i class="fa-brands fa-behance"></i>
+
+            <h1 class="bold-title">I AM JONATHAN DOE</h1>
+            <P id="description">I'm Jonathan Doe, professional web developer with long time experience in this field</P>
+
+            <div>
+               <button class="btn">My Portfolio</button>
+               <button class="btn-main">Hire Me Now</button>
+               </button>
             </div>
          </div>
 
-         <h1>I AM JONATHAN DOE</h1>
-         <P>I'm jonathan doe, professional web developer with long time experience in this field</P>
-        
+         <!-- right side  -->
          <div>
-<button> My Portfolio</button>
-<button>Hire me</button>
-</button>
+            <img id="profileimg" src="./images/profileimg.png" alt="profileimg">
          </div>
+
+      </section>
+
+      <!-- Services section -->
+      <section id="services-section">
+         <!-- top part -->
+         <div class="services-top">
+            <p id="red">SERVICES</p>
+            <h2 class="services-header">My services</h2>
+            <p class="services-paragraph">Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+               Lorem Ipsum standard dummy text.</p>
+            <div class="underline"></div>
+         </div>
+
+         <!-- bottom part -->
+         <div class="horizontal services-container">
+            <div class="card">
+               <i class="fa-brands fa-github"></i>
+               <h3>Web Development</h3>
+               <p>Lorem Ipsum is simply dummy text of the printing typesetting industry. simply dummy</p>
+            </div>
+
+            <div class="card">
+               <i class="fa-regular fa-cube"></i>
+               <h3>Web design</h3>
+               <p>Lorem Ipsum is simply dummy text of the printing typesetting industry. simply dummy</p>
+            </div>
+
+            <div class="card">
+               <i class="fa-solid fa-file-video"></i>
+               <h3>Video editing</h3>
+               <p>Lorem Ipsum is simply dummy text of the printing typesetting industry. simply dummy</p>
+            </div>
+
+            <div class="card">
+               <i class="fa-solid fa-camera"></i>
+               <h3>Photography</h3>
+               <p>Lorem Ipsum is simply dummy text of the printing typesetting industry. simply dummy</p>
+
+            </div>
+
+            <div class="card">
+               <i class="fa-brands fa-apple"></i>
+               <h3>App Developing</h3>
+               <p>Lorem Ipsum is simply dummy text of the printing typesetting industry. simply dummy</p>
+            </div>
+
+            <div class="card">
+               <i class="fa-brands fa-yoast"></i>
+               <h3>SEO expart</h3>
+               <p>Lorem Ipsum is simply dummy text of the printing typesetting industry. simply dummy</p>
+            </div>
+         </div>
+      </section>
+
+      <!-- about section -->
+      <section class="about-section">
+
+         <div class="section-header">
+            <h1>About Me</h1>
+            <p>
+               Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+               Lorem Ipsum standard dummy text.
+            </p>
+            <div class="divider"></div>
+         </div>
+
+         <div class="about-content">
+
+            <div class="about-image">
+               <!-- Replace with your image -->
+               <img src="./images/man smiling.png" alt="Profile Image">
+            </div>
+
+            <div class="about-text">
+               <h2>Hi There</h2>
+               <p>
+                  In id nulla magna. Nullam posuere fermentum mattis. Nunc id dui at sapien
+                  faucibus fermentum ut vel diam. Nullam tempus, nunc id efficitur sagittis,
+                  urna est ultricies eros, ac porta sem turpis.
+               </p>
+               <p>
+                  Nunc id efficitur sagittis, urna est ultricies eros, ac porta sem turpis
+                  porta sem turpis quis leo. Nulla in feugiat elit.
+               </p>
+            </div>
+
+         </div>
+
+         <div class="info-grid">
+            <div class="info-item">
+               <span>Name:</span>
+               <p>Jonathan Doe</p>
+            </div>
+
+            <div class="info-item">
+               <span>Phone:</span>
+               <p>+1 023 454 345</p>
+            </div>
+
+            <div class="info-item">
+               <span>Email:</span>
+               <p>example@domain.com</p>
+            </div>
+
+            <div class="info-item">
+               <span>LinkedIn:</span>
+               <p>Jonathan_123</p>
+            </div>
+         </div>
+         </div>
+
+         <!-- skills section -->
+         <section class="skills-section">
+
+            <div class="skills-container">
+
+               <!-- Left Content -->
+               <div class="skills-left">
+                  <span class="small-title">I'M EXPERT ON</span>
+                  <h2>Let's Work<br> Together</h2>
+
+                  <p>
+                     Phasellus accumsan scelerisque dolor, quis mattis justo bibendum non.
+                     Nulla sollicitudin turpis in enim elementum varius. Vestibulum ante
+                     ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae
+                  </p>
+
+                  <a href="#" class="hire-btn">Hire Me Now</a>
+               </div>
+
+               <!-- Right Skills -->
+               <div class="skills-right">
+
+                  <div class="skill">
+                     <div class="skill-info">
+                        <span>Node JS</span>
+                        <span>88%</span>
+                     </div>
+                     <div class="progress-bar">
+                        <div class="progress" style="width:88%;"></div>
+                     </div>
+                  </div>
+
+                  <div class="skill">
+                     <div class="skill-info">
+                        <span>Python</span>
+                        <span>81%</span>
+                     </div>
+                     <div class="progress-bar">
+                        <div class="progress" style="width:81%;"></div>
+                     </div>
+                  </div>
+
+                  <div class="skill">
+                     <div class="skill-info">
+                        <span>Laravel</span>
+                        <span>70%</span>
+                     </div>
+                     <div class="progress-bar">
+                        <div class="progress" style="width:70%;"></div>
+                     </div>
+                  </div>
+
+                  <div class="skill">
+                     <div class="skill-info">
+                        <span>SEO</span>
+                        <span>90%</span>
+                     </div>
+                     <div class="progress-bar">
+                        <div class="progress" style="width:90%;"></div>
+                     </div>
+                  </div>
+
+               </div>
+
+            </div>
+
+         </section>
+
+         <!-- portfolio section -->
+         <section class="portfolio-section">
+    <h1>Portfolio<br>Showcase</h1>
+    <p>
+        We're a WordPress Theme Development company. 
+        With more than ten years of knowledge and expertise.
+    </p>
+    <div class="accent-line"></div>
+
+    <div class="filter-menu">
+        <a href="#" class="active">All Works</a>
+        <a href="#">Art Direction</a>
+        <a href="#">Branding</a>
+        <a href="#">Design</a>
+        <a href="#">Web</a>
     </div>
+<section class="portfolio-grid">
+    <div class="grid-container">
 
-    <!-- right side  -->
-     <div>
-        <img src="./images/profileimg.png" alt="profileimg">
-     </div>
+        <div class="grid-item">
+            <img src="./images/art direction rock.jpg" alt="Art Direction Rock">
+        </div>
+
+        <div class="grid-item tall">
+            <img src="./images/branding in time.jpg" alt="Branding In Time">
+        </div>
+
+        <div class="grid-item">
+            <img src="./images/design mockup.jpg" alt="Design Mockup">
+        </div>
+
+        <div class="grid-item">
+            <img src="./images/web treasure.jpg" alt="Web Treasure">
+        </div>
+
+        <div class="grid-item">
+            <img src="./images/branding handcraft.jpg" alt="Branding Handcraft">
+        </div>
+
+        <div class="grid-item wide">
+            <img src="./images/daily note.jpg" alt="Daily Note">
+        </div>
+ <!-- Column 1 -->
+        <div class="grid-item tall">
+            <img src="./images/design pencil.jpg" alt="Design Pencil">
+        </div>
+
+        <!-- Column 2 -->
+        <div class="grid-item tall">
+            <img src="./images/web focus.jpg" alt="Web Focus">
+        </div>
+
+
+
+    </div>
 </section>
 
-<!-- Services section -->
- <section id="services"></section>
- <!-- top part -->
- <div>
-    <p>services</p>
-    <h2>My services</h2>
-<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum standard dummy text.</p>
- </div>
 
-<!-- bottom part -->
- <div><div><div class="card"></div>
- <div class="card">
-<i class="fa-brands fa-github"></i>
-<h3>Web Development</h3>
-<p>Lorem Ipsum is simply dummy text of the printing typesetting industry. simply dummy</p>
- </div>
- <div class="card">
-    <i class="fa-regular fa-cube"></i>
-    <h3>Web design</h3>
-    <p>Lorem Ipsum is simply dummy text of the printing typesetting industry. simply dummy</p>
- </div>
- <div class="card">
-    <i class="fa-solid fa-file-video"></i>
-    <h3>Video editing</h3>
-    <p>Lorem Ipsum is simply dummy text of the printing typesetting industry. simply dummy</p>
- </div>
- <div class="card">
-    <i class="fa-solid fa-camera"></i>
-    <h3>Photography</h3>
-    <p>Lorem Ipsum is simply dummy text of the printing typesetting industry. simply dummy</p>
+         <!-- blog section -->
+         <section id="blog"></section>
 
- </div>
- <div class="card">
-    <i class="fa-brands fa-apple"></i>
-    <h3>App Developing</h3>
-    <p>Lorem Ipsum is simply dummy text of the printing typesetting industry. simply dummy</p>
- </div> <div class="card">
-    <i class="fa-brands fa-yoast"></i>
-    <h3>SEO expart</h3>
-    <p>Lorem Ipsum is simply dummy text of the printing typesetting industry. simply dummy</p>
- </div>
- </div></div>
+         <!-- contact section -->
+         <section id="contact"></section>
 
- <!-- about section -->
- <section id="about">
-    <div></div>
-    <!-- top part -->
-     <h3>About Me</h3>
-     <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum standard dummy text.</p>
+   </main>
 
-
-
-<div></div>
-<!-- bottom part -->
- <img src="./images/man smiling.png" alt="">
- <h3>Hi There</h3>
- <p>In id nulla magna. Nullam posuere fermentum mattis. Nunc id dui at sapien faucibus fermentum ut vel diam. Nullam tempus, nunc id efficitur sagittis, urna est ultricies eros, ac porta sem turpis</p>
- <p>nunc id efficitur sagittis, urna est ultricies eros, ac porta sem turpis porta sem turpis quis leo. Nulla in feugiat elit</p>
- <h4>Name:</h4>Jonathan Doe
- <h4>Phone:</h4>+1 023 454 345
- <h4>Email:</h4>example@domain.com
- <h4>Linkedin:</h4>Jonathan_123
- </section>
-
- <!-- skills section -->
- <section id="skills">
-    <!-- left side -->
-    <div>
-        <p>I'M EXPERT ON</p>
-        <h2>Let's work together</h2>
-        <p>Phasellus accumsan scelerisque dolor, quis mattis justo bibendum non. Nulla sollicitudin turpis in enim elementum varius. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae</p>
-        <button>Hire me Now</button>
-
-    </div>
-    <!-- right side -->
-     <div>
-        <h3>Node JS</h3>
-        <p>88%</p>
-
-     </div>
-     <div>
-        <h3>Python</h3>
-        <p>81%</p>
-
-     </div>
-     <div>
-        <h3>Laravel</h3>
-        <p>90%</p>
-
-     </div>
-     <div>
-        <h3>SEO</h3>
-        <p>90%</p>
-
-     </div>
- </section>
-
- <!-- portfolio section -->
- <section id="portfolio">
-    <!-- top part -->
-     <div>
-        <h2>Portfolio Showcase</h2>
-        <p>We’re a WordPress Theme Development company . With more than ten years of knowledge and expertise.</p>
-
-     </div>
-     <!-- bottom part -->
-      <div>
-        <button>All Work</button>
-        <button>Art Direction</button>
-        <button>Branding</button>
-        <button>Design</button>
-        <button>Web</button>
-
-
-      </div>
-      <div class="img"><img src="./images/art direction rock.jpg" alt=""></div>
-      <div class="img"><img src="./images/branding in time.jpg" alt=""></div>
-      <div class="img"><img src="./images/design mockup.jpg" alt=""></div>
-      <div class="img"><img src="./images/web treasure.jpg" alt=""></div>
-      <div class="img"><img src="./images/branding handcraft.jpg" alt=""></div>
-      <div class="img"><img src="./images/daily note.jpg" alt=""></div>
-      <div class="img"><img src="./images/design pencil.jpg" alt=""></div>
-      <div class="img"><img src="./images/web focus.jpg" alt=""></div>
- </section>
-
- <!-- blog section -->
- <section id="blog"></section>
-
- <!-- contact section -->
- <section id="contact"></section>
-
-</main>
-
-    <!-- footer part -->
-     <footer></footer>
+   <!-- footer part -->
+   <footer></footer>
 
 </body>
+
 </html>
